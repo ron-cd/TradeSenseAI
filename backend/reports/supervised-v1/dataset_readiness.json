@@ -1,0 +1,54 @@
+{
+    "report_version": "dataset-readiness-v1",
+    "status": "PASSED",
+    "registry_version": "dataset-registry-v1",
+    "dataset_id": "3918ba0a65d9493fa07d44ff1b242932571b92425f6557ec23beb2ded4cfcd5a",
+    "supervised_version": "supervised-v1",
+    "total_supervised_rows": 1050156,
+    "total_parquet_bytes": 249488098,
+    "feature_count": 28,
+    "supervised_column_count": 32,
+    "partition_rows": {
+        "train": 742026,
+        "validation": 131025,
+        "test": 177105
+    },
+    "checks": {
+        "approved_artifact_fingerprints": true,
+        "approved_partition_manifest_fingerprints": true,
+        "ordered_schema_consistency": true,
+        "data_type_consistency": true,
+        "chronological_partition_isolation": true,
+        "partition_local_target_boundaries": true,
+        "training_provenance": true,
+        "validation_provenance": true,
+        "test_provenance": true,
+        "validation_to_test_manifest_linkage": true,
+        "shared_historical_source_fingerprints": true,
+        "runtime_consistency": true,
+        "original_artifacts_unchanged": true
+    },
+    "scope": {
+        "full_structural_and_provenance_verification": true,
+        "independent_reconstruction": "Available through explicit recompute mode",
+        "model_trained": false,
+        "model_evaluated": false,
+        "heldout_statistics_reported": false,
+        "test_predictions_generated": false
+    },
+    "development_policy": {
+        "allowed_partitions": [
+            "train",
+            "validation"
+        ],
+        "test_reserved_for_final_evaluation": true,
+        "test_available_to_development_loader": false
+    },
+    "limitations": [
+        "Test sealing is application-level, not encryption.",
+        "Artifact hashes detect changes but are not digital signatures.",
+        "Dataset verification does not establish predictive usefulness.",
+        "Model-level leakage protection remains required.",
+        "Live inference equivalence has not yet been verified."
+    ]
+}

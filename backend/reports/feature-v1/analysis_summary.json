@@ -1,0 +1,161 @@
+{
+  "feature_version": "feature-v1",
+  "feature_family_versions": {
+    "trend": "trend-v1",
+    "momentum": "momentum-v1",
+    "volatility": "volatility-v1",
+    "volume_price": "volume-price-v1",
+    "obv": "obv-v1"
+  },
+  "scope": "training-period ready features only; labels not loaded",
+  "source_candles": 743040,
+  "ready_rows": 742041,
+  "feature_count": 28,
+  "feature_columns": [
+    "sma_20_distance",
+    "sma_50_distance",
+    "sma_200_distance",
+    "ema_7_distance",
+    "ema_25_distance",
+    "ema_50_distance",
+    "ema_99_distance",
+    "ema_200_distance",
+    "rsi_14",
+    "macd_line_relative",
+    "macd_signal_relative",
+    "macd_histogram_relative",
+    "stoch_rsi_k",
+    "stoch_rsi_d",
+    "atr_14_relative",
+    "bb_20_bandwidth",
+    "bb_20_percent_b",
+    "relative_volume_20",
+    "taker_buy_volume_ratio",
+    "candle_body_relative",
+    "upper_wick_relative",
+    "lower_wick_relative",
+    "candle_range_relative",
+    "return_1",
+    "return_5",
+    "return_15",
+    "return_60",
+    "obv_change_20_relative"
+  ],
+  "first_open_time": "2024-11-01T16:39:00+00:00",
+  "last_open_time": "2026-03-31T23:59:00+00:00",
+  "warmup_excluded": 999,
+  "potential_supervised_rows": 742026,
+  "high_correlation_threshold": 0.95,
+  "near_constant_fraction": 0.999,
+  "unique_pairs": 378,
+  "within_family_pairs": 91,
+  "cross_family_pairs": 287,
+  "undefined_pairs": 0,
+  "high_pairs": 6,
+  "high_within_family_pairs": 5,
+  "high_cross_family_pairs": 1,
+  "constant_features": [],
+  "near_constant_features": [],
+  "highly_correlated_pairs": [
+    {
+      "rank": 1,
+      "feature_a": "candle_body_relative",
+      "feature_b": "return_1",
+      "family_a": "volume_price",
+      "family_b": "volume_price",
+      "pair_type": "within-family",
+      "correlation": 0.9999685295733447,
+      "absolute_correlation": 0.9999685295733447,
+      "high_correlation": true
+    },
+    {
+      "rank": 2,
+      "feature_a": "sma_200_distance",
+      "feature_b": "ema_200_distance",
+      "family_a": "trend",
+      "family_b": "trend",
+      "pair_type": "within-family",
+      "correlation": 0.9832468275678554,
+      "absolute_correlation": 0.9832468275678554,
+      "high_correlation": true
+    },
+    {
+      "rank": 3,
+      "feature_a": "sma_50_distance",
+      "feature_b": "ema_50_distance",
+      "family_a": "trend",
+      "family_b": "trend",
+      "pair_type": "within-family",
+      "correlation": 0.9828256849158635,
+      "absolute_correlation": 0.9828256849158635,
+      "high_correlation": true
+    },
+    {
+      "rank": 4,
+      "feature_a": "sma_20_distance",
+      "feature_b": "ema_25_distance",
+      "family_a": "trend",
+      "family_b": "trend",
+      "pair_type": "within-family",
+      "correlation": 0.9681602634578357,
+      "absolute_correlation": 0.9681602634578357,
+      "high_correlation": true
+    },
+    {
+      "rank": 5,
+      "feature_a": "sma_50_distance",
+      "feature_b": "macd_line_relative",
+      "family_a": "trend",
+      "family_b": "momentum",
+      "pair_type": "cross-family",
+      "correlation": 0.9631689827921998,
+      "absolute_correlation": 0.9631689827921998,
+      "high_correlation": true
+    },
+    {
+      "rank": 6,
+      "feature_a": "macd_line_relative",
+      "feature_b": "macd_signal_relative",
+      "family_a": "momentum",
+      "family_b": "momentum",
+      "pair_type": "within-family",
+      "correlation": 0.9536300096389061,
+      "absolute_correlation": 0.9536300096389061,
+      "high_correlation": true
+    }
+  ],
+  "identities": [
+    {
+      "identity": "MACD histogram",
+      "rows": 742041,
+      "passed": true,
+      "max_absolute_error": 2.6020852139652106e-18
+    },
+    {
+      "identity": "Bollinger/SMA distance",
+      "rows": 742041,
+      "passed": true,
+      "max_absolute_error": 1.1449174941446927e-16
+    },
+    {
+      "identity": "Candle range",
+      "rows": 742041,
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17
+    },
+    {
+      "identity": "Opening gap/body/return 1",
+      "rows": 742041,
+      "passed": true,
+      "max_absolute_error": 2.220446049250313e-16
+    }
+  ],
+  "opening_gap_diagnostics": {
+    "zero_opening_gap_count": 387683,
+    "nonzero_opening_gap_count": 354358,
+    "exact_body_return_equality_count": 12311,
+    "max_absolute_body_return_difference": 0.0016402009271906104,
+    "max_absolute_opening_gap": 0.0017166578405165556
+  },
+  "features_removed": []
+}

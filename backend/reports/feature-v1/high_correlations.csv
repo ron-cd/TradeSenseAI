@@ -1,0 +1,7 @@
+rank,feature_a,feature_b,family_a,family_b,pair_type,correlation,absolute_correlation,high_correlation
+1,candle_body_relative,return_1,volume_price,volume_price,within-family,0.9999685295733447,0.9999685295733447,True
+2,sma_200_distance,ema_200_distance,trend,trend,within-family,0.98324682756785542,0.98324682756785542,True
+3,sma_50_distance,ema_50_distance,trend,trend,within-family,0.98282568491586353,0.98282568491586353,True
+4,sma_20_distance,ema_25_distance,trend,trend,within-family,0.96816026345783568,0.96816026345783568,True
+5,sma_50_distance,macd_line_relative,trend,momentum,cross-family,0.96316898279219976,0.96316898279219976,True
+6,macd_line_relative,macd_signal_relative,momentum,momentum,within-family,0.9536300096389061,0.9536300096389061,True
