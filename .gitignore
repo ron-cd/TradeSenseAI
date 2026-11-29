@@ -1,5 +1,6 @@
 # Python environment
 .venv/
+.vscode/
 
 # Python cache
 __pycache__/
@@ -37,5 +38,9 @@ backend/ml/models/
 /backend/reports/modeling-v1/calibration-v1/
 PHASE_3_5A_REPAIR_README.txt
 
-# Phase 3.5C candidate comparison
+# Modeling candidate comparison artifacts
 /backend/reports/modeling-v1/candidate-comparison-v1/
+/backend/reports/modeling-v1/walk-forward-search-v1/
+/backend/reports/modeling-v1/feature-importance-v1/
+/backend/reports/modeling-v1/feature-ablation-v1/
+/backend/reports/modeling-v1/feature-subset-decision-v1/
