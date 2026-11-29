@@ -1,0 +1,41 @@
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Historical datasets
+backend/data/raw/
+backend/data/processed/
+backend/data/processed/features/
+backend/data/processed/supervised/
+
+# Future trained model artifacts
+backend/ml/models/
+
+# Local configuration
+.env
+
+# Temporary files
+*.tmp
+*.part
+
+# Initial XGBoost experiment artifacts
+/backend/reports/modeling-v1/xgboost-initial-v1/
+/backend/reports/modeling-v1/.xgboost-stage-*/
+/backend/reports/modeling-v1/xgboost-analysis-v1/
+/backend/reports/modeling-v1/baselines-v1/
+
+
+# Phase 3.5A artifacts and repair archives
+/backend/reports/modeling-v1/imbalance-v1/
+/backend/reports/modeling-v1/.imbalance-stage-*/
+/backend/reports/modeling-v1/.imbalance-repair/
+/backend/reports/modeling-v1/.imbalance-repair-stage-*/
+/backend/reports/modeling-v1/calibration-v1/
+PHASE_3_5A_REPAIR_README.txt
+
+# Phase 3.5C candidate comparison
+/backend/reports/modeling-v1/candidate-comparison-v1/
