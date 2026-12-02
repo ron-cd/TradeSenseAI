@@ -23,22 +23,7 @@ backend/ml/models/
 *.tmp
 *.part
 
-# Initial XGBoost experiment artifacts
-/backend/reports/modeling-v1/xgboost-initial-v1/
-/backend/reports/modeling-v1/.xgboost-stage-*/
-/backend/reports/modeling-v1/xgboost-analysis-v1/
-/backend/reports/modeling-v1/baselines-v1/
-
-
-# Phase 3.5A artifacts and repair archives
-/backend/reports/modeling-v1/imbalance-v1/
-/backend/reports/modeling-v1/.imbalance-stage-*/
-/backend/reports/modeling-v1/.imbalance-repair/
-/backend/reports/modeling-v1/.imbalance-repair-stage-*/
-/backend/reports/modeling-v1/calibration-v1/
-PHASE_3_5A_REPAIR_README.txt
-
-# Modeling candidate comparison artifacts
+# Modeling Reports
 /backend/reports/modeling-v1/candidate-comparison-v1/
 /backend/reports/modeling-v1/walk-forward-search-v1/
 /backend/reports/modeling-v1/feature-importance-v1/
@@ -51,3 +36,25 @@ PHASE_3_5A_REPAIR_README.txt
 /backend/reports/modeling-v1/.final-model-stage-*/
 /backend/reports/modeling-v1/.final-model-v1.lock/
 /backend/reports/modeling-v1/inference-readiness-v1/
+/backend/reports/modeling-v1/imbalance-v1/
+/backend/reports/modeling-v1/.imbalance-stage-*/
+/backend/reports/modeling-v1/.imbalance-repair/
+/backend/reports/modeling-v1/.imbalance-repair-stage-*/
+/backend/reports/modeling-v1/calibration-v1/
+PHASE_3_5A_REPAIR_README.txt
+/backend/reports/modeling-v1/xgboost-initial-v1/
+/backend/reports/modeling-v1/.xgboost-stage-*/
+/backend/reports/modeling-v1/xgboost-analysis-v1/
+/backend/reports/modeling-v1/baselines-v1/
+
+# Backtesting reports
+/backend/reports/backtesting-v1/synthetic-backtest-v1/
+/backend/reports/backtesting-v1/strategy-readiness-v1/
+/backend/reports/backtesting-v1/cost-readiness-v1/
+/backend/reports/backtesting-v1/historical-alignment-v1/
+/backend/reports/backtesting-v1/.alignment-stage-*/
+/backend/reports/backtesting-v1/historical-alignment-v1.lock/
+/backend/reports/backtesting-v1/evaluation-protocol-v1/
+/backend/reports/backtesting-v1/historical-development-v1/
+/backend/reports/backtesting-v1/.historical-development-v1.lock/
+/backend/reports/backtesting-v1/development-comparison-v1/
