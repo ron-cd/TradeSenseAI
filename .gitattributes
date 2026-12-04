@@ -54,3 +54,15 @@
 /backend/ml/backtesting/development_comparison.py -text
 /backend/ml/backtesting/comparison_readiness.py -text
 /backend/ml/backtesting/explore_development_comparison.py -text
+/backend/ml/backtesting/performance_diagnostics.py -text
+/backend/ml/backtesting/diagnostic_readiness.py -text
+/backend/ml/backtesting/explore_performance_diagnostics.py -text
+/backend/ml/backtesting/exposure_diagnostics.py -text
+/backend/ml/backtesting/exposure_readiness.py -text
+/backend/ml/backtesting/explore_exposure_diagnostics.py -text
+/backend/ml/backtesting/risk_controls.py -text
+/backend/ml/backtesting/risk_readiness.py -text
+/backend/ml/backtesting/explore_risk_readiness.py -text
+/backend/ml/backtesting/readiness_assessment.py -text
+/backend/ml/backtesting/consolidated_readiness.py -text
+/backend/ml/backtesting/explore_consolidated_readiness.py -text
