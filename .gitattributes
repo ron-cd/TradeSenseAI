@@ -66,3 +66,16 @@
 /backend/ml/backtesting/readiness_assessment.py -text
 /backend/ml/backtesting/consolidated_readiness.py -text
 /backend/ml/backtesting/explore_consolidated_readiness.py -text
+/backend/ml/backtesting/engineering_inventory.py -text
+/backend/ml/backtesting/explore_engineering_inventory.py -text
+/backend/ml/backtesting/downstream_contract.py -text
+/backend/ml/backtesting/explore_downstream_contract.py -text
+/backend/ml/backtesting/handoff_enforcement.py -text
+/backend/ml/backtesting/handoff_readiness.py -text
+/backend/ml/backtesting/explore_handoff_readiness.py -text
+/backend/ml/backtesting/handoff_audit.py -text
+/backend/ml/backtesting/explore_handoff_audit.py -text
+/backend/tests/test_engineering_inventory.py -text
+/backend/tests/test_downstream_contract.py -text
+/backend/tests/test_handoff_readiness.py -text
+/backend/tests/test_handoff_audit.py -text
