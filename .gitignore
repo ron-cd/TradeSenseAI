@@ -61,3 +61,7 @@ backend/ml/models/
 /backend/reports/backtesting-v1/exposure-diagnostics-v1/
 /backend/reports/backtesting-v1/risk-controls-v1/
 /backend/reports/backtesting-v1/consolidated-readiness-v1/
+/backend/reports/backtesting-v1/engineering-inventory-v1/
+/backend/reports/backtesting-v1/downstream-contract-v1/
+/backend/reports/backtesting-v1/handoff-readiness-v1/
+/backend/reports/backtesting-v1/handoff-audit-v1/
